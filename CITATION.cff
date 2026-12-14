@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset or workflow, please cite it as below."
 title: "NNSC-Kenya: Evidence dataset on solutions for non-nutrient soil constraints"
 version: 1.0.0
-date-released: 2026-12-01            
+date-released: 2026-12-14            
 type: dataset
 authors:
   - last name: Mkiza

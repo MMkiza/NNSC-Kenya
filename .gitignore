@@ -1,0 +1,31 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Downloaded spatial data (re-created by scripts/01_constraint_maps.R)
+geodata_cache/
+outputs/constraint_layers/
+*.tif
+
+# Map outputs and cropland-severity summaries (under refinement; not released)
+outputs/maps/*
+!outputs/maps/.gitkeep
+
+# Intermediate R objects (re-created by script 02; CSV versions are committed)
+*.rds
+
+# PDF copies of figures (PNG versions are committed)
+outputs/**/*.pdf
+
+# Full ERA compilation (only the country extract is kept in data/)
+data/ERA_Compiled.*
+
+# Documents that are not part of the workflow
+*.docx
+*.pptx
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

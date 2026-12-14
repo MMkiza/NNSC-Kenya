@@ -1,0 +1,18 @@
+{
+  "title": "NNSC-Kenya: Evidence dataset on solutions for non-nutrient soil constraints in Kenya",
+  "upload_type": "dataset",
+  "description": "<p>A dataset of field-experiment evidence on soil management practices that address non-nutrient soil constraints in Kenya (soil acidity, soil organic matter depletion, soil moisture deficit, erosion, compaction, biological constraints, salinity and waterlogging), derived from the Evidence for Resilient Agriculture (ERA) database. Each treatment-control comparison is classified by practice, intervention family, constraint addressed, outcome and contrast type, with effect sizes. The R workflow that builds and analyses the dataset is included and can be applied to other African countries covered by ERA.</p>",
+  "creators": [
+    {
+      "name": "Mkiza, Mordecai",
+      "affiliation": "Alliance of Bioversity International and CIAT",
+      "orcid": "https://orcid.org/0009-0008-2206-8176"
+    }
+  ],
+  "contributors": [],
+  "keywords": ["soil constraints", "soil acidity", "soil organic matter", "evidence synthesis", "meta-analysis", "Kenya", "ERA"],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0"
+}

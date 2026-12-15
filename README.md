@@ -97,7 +97,7 @@ Or run the scripts one at a time, in order (`scripts/01_…` to `scripts/04_…`
 
 ## Data sources
 
-- **Evidence:** Evidence for Resilient Agriculture (ERA) database [add link and the version used].
+- **Evidence:** Evidence for Resilient Agriculture (ERA) database [https://doi.org/10.7910/DVN/C3YBNN], Version 2.
 - **Soil properties:** SoilGrids 2.0.
 - **Cropland:** GLAD global cropland (2019).
 - **Climate:** WorldClim 2.1.

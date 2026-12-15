@@ -1,0 +1,32 @@
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-pc-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0
+
+locale:
+[1] C
+
+time zone: Africa/Nairobi
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] forcats_1.0.0       ggplot2_3.4.4       clubSandwich_0.5.10
+ [4] metafor_4.4-0       numDeriv_2016.8-1.1 metadat_1.2-0      
+ [7] Matrix_1.6-5        tibble_3.2.1        purrr_1.0.2        
+[10] stringr_1.5.1       tidyr_1.3.1         dplyr_1.1.4        
+
+loaded via a namespace (and not attached):
+ [1] gtable_0.3.4      compiler_4.3.3    tidyselect_1.2.0  textshaping_0.3.7
+ [5] systemfonts_1.0.5 scales_1.3.0      lattice_0.22-5    R6_2.5.1         
+ [9] labeling_0.4.3    generics_0.1.3    munsell_0.5.0     pillar_1.9.0     
+[13] rlang_1.1.3       utf8_1.2.4        stringi_1.8.3     mathjaxr_1.6-0   
+[17] cli_3.6.2         withr_2.5.0       magrittr_2.0.3    grid_4.3.3       
+[21] sandwich_3.1-0    lifecycle_1.0.4   nlme_3.1-164      vctrs_0.6.5      
+[25] glue_1.7.0        farver_2.1.1      ragg_1.2.7        zoo_1.8-12       
+[29] fansi_1.0.5       colorspace_2.1-0  tools_4.3.3       pkgconfig_2.0.3  

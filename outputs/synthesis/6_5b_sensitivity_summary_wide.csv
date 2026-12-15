@@ -1,0 +1,22 @@
+"contrast","intervention_family","main","observed_SD_only","no_single_rep","no_text_flags","no_shared_bg_practice","independent_errors","unweighted"
+"A: practice alone","Agroforestry: alley cropping",-5.64655785848439,NA,-7.59707183311646,-5.64655785848439,NA,0.436927361249095,0.913522695603408
+"A: practice alone","Agroforestry: biomass transfer",96.5785936402175,NA,NA,96.5785936402175,NA,96.2199957616206,94.9706108148186
+"A: practice alone","Crop diversification",-18.8358376246274,-28.0827072540735,-23.0733993124381,-18.8358376246274,-21.6867982753732,-18.6656844489416,-18.7535056482921
+"A: practice alone","Crop residue management",18.1823102503255,NA,18.1823102503255,18.1823102503255,NA,17.9174564441478,16.7578745277485
+"A: practice alone","In-field water harvesting",NA,NA,NA,NA,NA,NA,NA
+"A: practice alone","Organic amendments",64.5449631843185,NA,69.0505336004733,64.5449631843185,69.1791015599757,64.1943828192868,63.8717518878105
+"A: practice alone","Physical soil and water conservation",NA,NA,NA,NA,NA,NA,NA
+"A: practice alone","Reduced and zero tillage",-8.37880386583144,NA,-8.37880386583144,-8.37880386583144,NA,-7.95743839977281,-8.14194707155369
+"A: practice alone","Soil cover and mulching",53.5499241718203,NA,53.9798834708345,53.5499241718203,NA,55.2794070509081,58.9235924449072
+"A: practice alone","Supplementary water supply",NA,NA,NA,NA,NA,NA,NA
+"B: added to fertiliser","Agroforestry: alley cropping",NA,NA,NA,NA,NA,NA,NA
+"B: added to fertiliser","Agroforestry: biomass transfer",59.8469161749986,NA,67.3181261267327,34.8494571080841,72.9442686488167,59.8479798026734,59.0856501362015
+"B: added to fertiliser","Crop diversification",11.308303846725,18.8685910858342,-1.23042692247674,10.7514076940762,1.96027155082987,10.6402549841274,10.9919699675499
+"B: added to fertiliser","Crop residue management",24.8892097980105,NA,24.8892097980105,16.6133152650516,27.0503205070699,25.5468654409881,25.7973034639632
+"B: added to fertiliser","Improved fallows",NA,NA,NA,NA,NA,NA,NA
+"B: added to fertiliser","In-field water harvesting",NA,NA,NA,NA,NA,NA,NA
+"B: added to fertiliser","Organic amendments",39.027770959453,NA,39.1694607745942,30.89712027581,48.4859118946971,39.1969624444847,39.7049146260699
+"B: added to fertiliser","Physical soil and water conservation",NA,NA,NA,NA,NA,NA,NA
+"B: added to fertiliser","Reduced and zero tillage",-9.15176700721037,NA,-9.15176700721037,-9.15176700721037,-9.01985906505409,-9.25895878206826,-9.70949918487127
+"B: added to fertiliser","Soil cover and mulching",9.24842325143296,NA,0.834422024503123,9.24842325143296,15.6366943434578,9.94562189233972,10.8489786399896
+"B: added to fertiliser","Supplementary water supply",NA,NA,NA,NA,NA,NA,NA

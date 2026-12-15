@@ -1,0 +1,4 @@
+"constraint","studies_present","studies_absent","k_present","k_absent","diff_pct_present_vs_absent","diff_lb","diff_ub","p","covariates","note"
+"SOM depletion",10,19,87,392,-13.5917696843851,-28.3579723915861,4.21790833568576,0.102540077601052,"status + contrast_type + intervention_family",NA
+"Soil moisture deficit",7,12,56,201,-56.9964418900661,-87.9507577225561,53.4790294304516,0.107831487453057,"status + contrast_type + intervention_family","robust df < 4: interpret with caution"
+"Water limitation (supply)",3,2,23,8,NA,NA,NA,NA,NA,"fewer than 3 studies in a group: not testable"

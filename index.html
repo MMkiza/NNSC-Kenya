@@ -389,8 +389,10 @@ const load = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f
   const nSites = drawMap(D.sites, cons.filter(c => !/Biological/.test(c)));
   const studies = new Set(D.sites.map(s => s.Code)).size;
   const excluded = D.excl.reduce((a, r) => a + +r.rows, 0), analytic = N0 - excluded - NOT_COMPUTABLE;
-  const withEvidence = D.lad.filter(r => +r.evidence_level > 0).length;
-  $('kpis').innerHTML = [[fmt(studies), 'studies'], [fmt(analytic), 'comparisons'], [fmt(nSites), 'mapped sites'], [`${withEvidence} of ${D.lad.length}`, 'constraints with any evidence']]
+  // A constraint has management evidence when at least one practice acting on it directly was studied,
+  // even if no study measured the constraint itself (soil acidity: liming, but no pH outcome).
+  const withEvidence = D.lad.filter(r => r.direct_practices && r.direct_practices !== 'NA').length;
+  $('kpis').innerHTML = [[fmt(studies), 'studies'], [fmt(analytic), 'comparisons'], [fmt(nSites), 'mapped sites'], [`${withEvidence} of ${D.lad.length}`, 'constraints with evidence on their management']]
     .map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
   const yA = D.y.filter(d => ct(d) === 'A' && num(d.pct) != null), yB = D.y.filter(d => ct(d) === 'B' && num(d.pct) != null);
   const sig = arr => arr.filter(d => num(d.p) < 0.05 && num(d.pct) > 0).sort((a, b) => b.pct - a.pct);
@@ -448,18 +450,21 @@ const load = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f
     [...D.lad].sort((a, b) => b.evidence_level - a.evidence_level).map(r => `<div class="r"><b>${esc(r.constraint)}</b>${[0, 1, 2, 3].map(i => `<div class="st${i <= +r.evidence_level && +r.evidence_level > 0 ? ' on' : ''}" title="${esc(LV[i])}"></div>`).join('')}<span>${esc(r.studies_any_outcome)} studies; ${esc(r.constraint_indicator_effects)}</span></div>`).join('');
 
   // Heatmaps
-  const heat = (el, data, rk, ck, vk, colOrder) => {
+  const heat = (el, data, rk, ck, vk, colOrder, lab = c => c) => {
     const rs = [...new Set(data.map(d => d[rk]))], cs = colOrder || [...new Set(data.map(d => d[ck]))];
     const v = new Map(data.map(d => [d[rk] + '|' + d[ck], +d[vk]])), mx = Math.max(...v.values());
     const bin = n => n >= mx * .6 ? 5 : n >= mx * .3 ? 4 : n >= mx * .12 ? 3 : n >= 3 ? 2 : 1;
     el.style.gridTemplateColumns = `minmax(9em,1.4fr) repeat(${cs.length},minmax(44px,1fr))`;
-    el.innerHTML = '<div></div>' + cs.map(c => `<div class="ch">${esc(c)}</div>`).join('') + rs.map(r => `<div class="rh">${esc(r)}</div>` + cs.map(c => {
+    el.innerHTML = '<div></div>' + cs.map(c => `<div class="ch">${esc(lab(c))}</div>`).join('') + rs.map(r => `<div class="rh">${esc(r)}</div>` + cs.map(c => {
       const n = v.get(r + '|' + c); if (!n) return `<div style="border:1px dashed var(--line)"></div>`;
-      const b = bin(n); return `<div style="background:var(--s${b});color:${b >= 4 ? '#fff' : 'var(--ink)'}" title="${esc(r)} × ${esc(c)}: ${n} studies">${n}</div>`; }).join('')).join('');
+      const b = bin(n); return `<div style="background:var(--s${b});color:${b >= 4 ? '#fff' : 'var(--ink)'}" title="${esc(r)} × ${esc(lab(c))}: ${n} stud${n === 1 ? 'y' : 'ies'}">${n}</div>`; }).join('')).join('');
   };
   const outs = [...new Set(D.fo.map(d => d.outcome_domain))].sort((a, b) => D.fo.filter(d => d.outcome_domain === b).length - D.fo.filter(d => d.outcome_domain === a).length);
   heat($('hfo'), D.fo, 'intervention_family', 'outcome_domain', 'studies', outs);
-  heat($('hca'), D.ca, 'constraint', 'AEZ16simple');
+  // Single zones first, then studies spanning two zones, then zone not known.
+  const rank = z => z === 'NA' ? 2 : z.includes(',') ? 1 : 0;
+  const zones = [...new Set(D.ca.map(d => d.AEZ16simple))].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+  heat($('hca'), D.ca, 'constraint', 'AEZ16simple', 'studies', zones, z => z === 'NA' ? 'zone not known' : z.replace(',', ' + '));
 
   // Notes
   $('smallstudy').textContent = 'Small-study check (effect size against its standard error, robust test): ' + D.ss.map(d => `${d.contrast_type.split(' (')[0]}: slope ${(+d.slope_se).toFixed(2)}, P = ${pval(num(d.p_robust))}`).join('; ') + '. A significant slope can signal small-study effects or publication bias.';

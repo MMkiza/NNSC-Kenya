@@ -5,6 +5,8 @@
 - A dataset of field-experiment evidence on soil management practices that address **non-nutrient soil constraints** in Kenya.
 - The R workflow that builds and analyses the dataset. The workflow can be rerun for any other African country covered by the source database.
 
+**Explore the results online:** [mmkiza.github.io/NNSC-Kenya](https://mmkiza.github.io/NNSC-Kenya/). The page reads the tables in `outputs/`, so it updates whenever the workflow is rerun and the results are pushed.
+
 Non-nutrient soil constraints are physical, chemical and biological limitations that restrict crop performance even when nutrients are supplied. They include:
 
 - soil acidity;
@@ -36,6 +38,8 @@ The evidence comes from treatment–control comparisons in field experiments com
 ```
 .
 ├── README.md                 this file
+├── index.html                results explorer, served by GitHub Pages
+├── .nojekyll                 tells GitHub Pages to serve files as they are
 ├── LICENSE                   licence for the code
 ├── CITATION.cff              how to cite (read by GitHub)
 ├── .zenodo.json              metadata for the Zenodo archive and DOI

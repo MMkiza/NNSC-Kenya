@@ -410,9 +410,20 @@ const load = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f
   const modelled = [...yA, ...yB], fams = [...new Set(modelled.map(d => d.intervention_family))];
   const noEffect = fams.filter(f => modelled.filter(d => d.intervention_family === f).every(d => num(d.p) >= 0.05));
   const bSig = sig(yB).map(d => d.intervention_family.toLowerCase());
-  $('finding').textContent = tA
-    ? `${tA.intervention_family} raise crop yields by ${Math.round(+tA.pct)}% on their own (95% CI ${Math.round(+tA.pct_lb)} to ${Math.round(+tA.pct_ub)}%, ${tA.studies} studies). In fertilised systems, ${list(bSig)} add yield. ${list(noEffect.map((f, i) => i ? f.toLowerCase() : f))} show no clear yield effect in any contrast.`
-    : 'Pooled effects of soil practices on crop yield and on the constraints they target.';
+  // The headline leads with the constraints: what was measured on them (6_2, A and B pooled), and where
+  // the practices act only by mechanism because too few studies measured the constraint (7_3).
+  const conSig = D.con.filter(d => num(d.p) < 0.05 && num(d.pct) > 0).sort((a, b) => b.pct - a.pct);
+  const conTxt = conSig.map(d => `${d.intervention_family.toLowerCase()} raises ${d.outcome_domain.toLowerCase()} by ${Math.round(+d.pct)}% (95% CI ${Math.round(+d.pct_lb)} to ${Math.round(+d.pct_ub)}%, ${d.studies} ${d.studies == 1 ? 'study' : 'studies'})`);
+  const unmeasured = D.lad.filter(r => r.direct_practices && r.direct_practices !== 'NA' && !/%/.test(r.constraint_indicator_effects || ''))
+    .map(r => r.constraint.toLowerCase().replace(/\(([^)]*), ([^)]*)\)/, '($1 and $2)'));
+  const conFams = new Set(D.con.filter(d => num(d.pct) != null).map(d => d.intervention_family));
+  const noneMeasured = noEffect.length && noEffect.every(f => !conFams.has(f));
+  const parts = [];
+  if (tA) parts.push(`${tA.intervention_family} raise crop yields by ${Math.round(+tA.pct)}% on their own (95% CI ${Math.round(+tA.pct_lb)} to ${Math.round(+tA.pct_ub)}%, ${tA.studies} studies)${bSig.length ? `, and in fertilised systems ${list(bSig)} add yield` : ''}.`);
+  if (conTxt.length) parts.push(`Measured on the constraints themselves, ${list(conTxt)}.`);
+  if (unmeasured.length) parts.push(`For ${list(unmeasured)}, practices act on the constraint by known mechanisms, but too few studies measure the constraint itself to estimate the effect.`);
+  if (noEffect.length) parts.push(`${list(noEffect.map((f, i) => i ? f.toLowerCase() : f))} show no clear yield effect in any contrast${noneMeasured ? ', and none has enough measurements to show whether it eases a constraint' : ''}.`);
+  $('finding').textContent = parts.length ? parts.join(' ') : 'Pooled effects of soil practices on crop yield and on the constraints they target.';
 
   // Screening flow
   const flow = [['Kenyan comparisons in ERA', N0, 'keep', S0],

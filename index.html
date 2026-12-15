@@ -79,6 +79,7 @@ th{font-weight:600;color:var(--ink2)}td.n{font-variant-numeric:tabular-nums;text
 .ladder .r{display:grid;grid-template-columns:minmax(0,14em) repeat(4,minmax(0,1fr)) minmax(0,1.6fr);gap:3px;align-items:center;font-size:13px;padding:3px 0}
 .ladder .st{height:26px;border-radius:3px;background:var(--s1)}
 .ladder .st.on{background:var(--brown)}
+.ladder .st.none{background:none;border:1.5px dashed var(--axis)}
 .ladder .hd{font-weight:600;color:var(--ink2);font-size:12px}
 @media(max-width:700px){.ladder .r{grid-template-columns:minmax(0,1fr) repeat(4,22px)}.ladder .r>:last-child{grid-column:1/-1;color:var(--ink2)}}
 figure{margin:18px 0 0}figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
@@ -105,6 +106,7 @@ footer{padding:36px 0;font-size:14px;color:var(--ink2)}
         <select id="mapc"></select></div>
       <svg id="map" viewBox="0 0 400 480" role="img" aria-label="Map of Kenya with study sites"></svg>
       <div class="legend" id="maplegend"></div>
+      <p class="note" style="margin:8px 0 0">Each dot is one study at one site; counts are study sites. Several studies share a location.</p>
     </div>
   </div>
 </header>
@@ -133,7 +135,7 @@ footer{padding:36px 0;font-size:14px;color:var(--ink2)}
     </div>
     <div>
       <h3>How effects are pooled</h3>
-      <p class="note">Effect size: the log response ratio ln(treatment ÷ control), bias-corrected. Sampling variances come from coefficients of variation pooled by outcome and crop, because most studies report no usable error. Three-level random-effects models (comparison within study) with correlated errors where comparisons share a control. Confidence intervals use cluster-robust CR2 errors by study, so they hold even if that correlation structure is not exactly right. Pooled only with at least 5 studies and 10 comparisons.</p>
+      <p class="note">Effect size: the log response ratio ln(treatment ÷ control), bias-corrected. Most comparisons report no usable error, so sampling variances come from coefficients of variation pooled within outcome and crop, or within outcome, or across all outcomes where too few studies report SDs. Three-level random-effects models (comparison within study) with correlated errors where comparisons share a control. Confidence intervals use cluster-robust CR2 errors by study, so they hold even if that correlation structure is not exactly right. Pooled only with at least 5 studies and 10 comparisons.</p>
       <p class="note">Each practice is linked to the constraints it acts on, directly or indirectly. Each site's constraint status comes from values the study reports, otherwise from SoilGrids, WorldClim and SRTM layers.</p>
     </div>
   </div>
@@ -146,7 +148,7 @@ footer{padding:36px 0;font-size:14px;color:var(--ink2)}
   <p>Pooled change in crop yield for single-practice treatments, A and B side by side. Select a family to see the practices inside it and how stable its estimate is across sensitivity analyses.</p>
   <div class="ctl">
     <button id="pi" aria-pressed="false">Show prediction intervals</button>
-    <span class="note">Filled marker: P &lt; 0.05. Hollow: P ≥ 0.05. Log scale.</span>
+    <span class="note">Filled marker: P &lt; 0.05. Hollow: P ≥ 0.05. Log scale; values beyond −80% or +900% are drawn at the edge.</span>
   </div>
   <div class="legend"><span><i style="background:var(--a)"></i>A: practice alone (circle)</span><span><i style="background:var(--b);border-radius:2px"></i>B: added to fertiliser (square)</span><span>▷ median only: too few studies to model</span></div>
   <div class="chart" id="fyield"></div>
@@ -159,14 +161,14 @@ footer{padding:36px 0;font-size:14px;color:var(--ink2)}
 
 <section id="constraint"><div class="wrap">
   <h2>Effects on the constraint itself</h2>
-  <p>Does the practice change the soil indicator it is meant to fix? Positive means improvement: more organic matter, more soil water, less erosion and runoff.</p>
+  <p>Does the practice change the soil indicator it is meant to fix? Single-practice treatments of practices that act directly on the constraint, with A and B pooled. Positive means improvement: more organic matter, more soil water, less erosion and runoff.</p>
   <div class="chart" id="fcon"></div>
   <details><summary>Table view</summary><div class="scroll" id="tcon"></div></details>
 </div></section>
 
 <section id="context" class="alt"><div class="wrap">
   <h2>Do practices work better where the constraint is present?</h2>
-  <p>Crop yield effects of practices that directly address a constraint, at sites where it is present versus absent. The test adjusts for contrast type and practice family.</p>
+  <p>Crop yield effects of single practices that directly address a constraint (A and B pooled), at sites where the study reported the constraint present versus absent. Spatial estimates are not used in this test. The test adjusts for contrast type and practice family.</p>
   <div class="legend"><span><i style="background:var(--pres)"></i>Constraint present</span><span><i style="background:var(--abs)"></i>Constraint absent</span></div>
   <div class="chart" id="fctx"></div>
   <div class="scroll" id="tctx"></div>
@@ -174,16 +176,17 @@ footer{padding:36px 0;font-size:14px;color:var(--ink2)}
 
 <section id="gaps"><div class="wrap">
   <h2>Where the evidence runs out</h2>
-  <p>Each constraint graded by how far the evidence goes, from no direct evidence (0) to effects tested against site context (3).</p>
+  <p>Each constraint graded by how far the evidence goes. The grade counts studies that test a practice acting directly on the constraint on its own (A or B). Studies of packages with fertiliser (C) or of several practices together are not counted, so a constraint can sit at 0 even though its practices were studied.</p>
+  <p class="note">0: fewer than 5 such studies. 1: at least 5 with crop yield. 2: a pooled effect on the constraint indicator. 3: yield effect compared between sites with and without the constraint. A constraint can reach 3 without 2. A dashed cell means no practice acting on the constraint was studied at all.</p>
   <div class="ladder" id="ladder"></div>
   <h3 style="margin-top:34px">Studies by practice family and outcome</h3>
-  <p class="note">Darker cells hold more studies; dashed cells hold none. Columns run from the most to the least studied outcome.</p>
+  <p class="note">Studies testing a single practice alone or added to fertiliser (A or B). Darker cells hold more studies; dashed cells hold none. Columns run from the most to the least studied outcome.</p>
   <div class="scroll"><div class="heat" id="hfo" style="min-width:760px"></div></div>
   <div class="grid2" style="margin-top:34px">
-    <div><h3>Studies by constraint and agroecological zone</h3><div class="scroll"><div class="heat" id="hca" style="min-width:520px"></div></div></div>
+    <div><h3>Studies by constraint and agroecological zone</h3><p class="note">Studies testing a single practice that acts directly on the constraint (A or B). Soil acidity, salinity and waterlogging have none, so they have no row.</p><div class="scroll"><div class="heat" id="hca" style="min-width:520px"></div></div></div>
     <div>
       <figure style="margin-top:0"><img src="outputs/figures/Fig_evidence_matrix_family_x_constraint.png" alt="Evidence matrix of studies and comparisons by intervention family and constraint" loading="lazy">
-      <figcaption>Studies / comparisons by family and constraint (figure from the workflow).</figcaption></figure></div>
+      <figcaption>Studies / comparisons by family and constraint, counting all contrast types (figure from the workflow). This is why soil acidity shows a study here (liming, 1 study / 56 comparisons) but not in the counts above.</figcaption></figure></div>
   </div>
 </div></section>
 
@@ -223,7 +226,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num = v => (v == null || v === '' || v === 'NA') ? null : +v;
 const fmt = n => n == null ? '–' : Math.round(n).toLocaleString('en');
-const pc = n => n == null ? '–' : (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(Math.round(n)) + '%';
+const pc = n => { if (n == null) return '–'; const r = Math.round(n); return (r > 0 ? '+' : r < 0 ? '−' : '') + Math.abs(r) + '%'; };
 const pval = p => p == null ? '–' : p < 0.001 ? '< 0.001' : p.toFixed(3);
 
 function parseCSV(t) {
@@ -298,7 +301,7 @@ function forest(el, rows, series, opt = {}) {
       y += (ih - ss.length * sh) / 2 + rowGap;
     });
     out += `<text x="${W}" y="${H-8}" font-size="11" text-anchor="end" fill="var(--ink2)">studies / effects</text>`;
-    hits.forEach((h, i) => out += `<rect class="hit" data-i="${i}" x="0" y="${h.y}" width="${W}" height="${h.h}" fill="transparent" tabindex="0" role="button" aria-label="${esc(h.r.label)}, ${esc(h.s.name)}: ${esc(describe(h.v))}" style="cursor:${opt.onRow?'pointer':'default'}"/>`);
+    hits.forEach((h, i) => out += `<rect class="hit" data-i="${i}" x="0" y="${h.y}" width="${W}" height="${h.h}" fill="transparent" tabindex="0" role="button" aria-label="${esc(h.r.label)}${h.r.sub ? ' (' + esc(h.r.sub) + ')' : ''}, ${esc(h.s.name)}:${esc(describe(h.v))}" style="cursor:${opt.onRow?'pointer':'default'}"/>`);
     el.innerHTML = out + '</svg>';
     el.querySelectorAll('.hit').forEach(n => {
       const h = hits[+n.dataset.i];
@@ -310,6 +313,9 @@ function forest(el, rows, series, opt = {}) {
     });
   };
   opt.pi = opt.pi || (() => false);
+  // Draw now, then redraw on resize. Relying on the observer's first callback alone
+  // left rebuilt detail panels blank.
+  draw();
   const ro = new ResizeObserver(draw); ro.observe(el);
   return draw;
 }
@@ -386,21 +392,26 @@ const load = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f
 
   // Hero
   const cons = Object.keys(D.sites[0]).slice(Object.keys(D.sites[0]).indexOf('Soil acidity'), Object.keys(D.sites[0]).indexOf('low_whc_sand'));
-  const nSites = drawMap(D.sites, cons.filter(c => !/Biological/.test(c)));
+  drawMap(D.sites, cons.filter(c => !/Biological/.test(c)));
+  // One row per study and site; several studies share a location, so count distinct coordinates.
+  const nLoc = new Set(D.sites.filter(s => num(s.lon) != null && num(s.lat) != null).map(s => s.lon + ',' + s.lat)).size;
   const studies = new Set(D.sites.map(s => s.Code)).size;
   const excluded = D.excl.reduce((a, r) => a + +r.rows, 0), analytic = N0 - excluded - NOT_COMPUTABLE;
   // A constraint has management evidence when at least one practice acting on it directly was studied,
   // even if no study measured the constraint itself (soil acidity: liming, but no pH outcome).
   const withEvidence = D.lad.filter(r => r.direct_practices && r.direct_practices !== 'NA').length;
-  $('kpis').innerHTML = [[fmt(studies), 'studies'], [fmt(analytic), 'comparisons'], [fmt(nSites), 'mapped sites'], [`${withEvidence} of ${D.lad.length}`, 'constraints with evidence on their management']]
+  $('kpis').innerHTML = [[fmt(studies), 'studies'], [fmt(analytic), 'comparisons'], [fmt(nLoc), 'site locations'], [`${withEvidence} of ${D.lad.length}`, 'constraints with evidence on their management']]
     .map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
   const yA = D.y.filter(d => ct(d) === 'A' && num(d.pct) != null), yB = D.y.filter(d => ct(d) === 'B' && num(d.pct) != null);
   const sig = arr => arr.filter(d => num(d.p) < 0.05 && num(d.pct) > 0).sort((a, b) => b.pct - a.pct);
-  const tA = sig(yA)[0], nullCount = new Set([...yA, ...yB].filter(d => num(d.p) >= 0.05).map(d => d.intervention_family)).size;
-  const noInd = D.lad.filter(r => +r.studies_constraint_indicator === 0).map(r => r.constraint.toLowerCase());
+  const tA = sig(yA)[0];
   const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+  // Families with at least one pooled estimate and no significant estimate in any contrast.
+  const modelled = [...yA, ...yB], fams = [...new Set(modelled.map(d => d.intervention_family))];
+  const noEffect = fams.filter(f => modelled.filter(d => d.intervention_family === f).every(d => num(d.p) >= 0.05));
+  const bSig = sig(yB).map(d => d.intervention_family.toLowerCase());
   $('finding').textContent = tA
-    ? `${tA.intervention_family} raise crop yields by ${Math.round(+tA.pct)}% on their own (95% CI ${Math.round(+tA.pct_lb)} to ${Math.round(+tA.pct_ub)}%, ${tA.studies} studies). ${sig(yB).length} famil${sig(yB).length === 1 ? 'y adds' : 'ies add'} yield on top of fertiliser, while ${nullCount} show no clear effect in at least one contrast. ${noInd.length} of ${D.lad.length} constraints have no study measuring the constraint itself: ${list(noInd)}.`
+    ? `${tA.intervention_family} raise crop yields by ${Math.round(+tA.pct)}% on their own (95% CI ${Math.round(+tA.pct_lb)} to ${Math.round(+tA.pct_ub)}%, ${tA.studies} studies). In fertilised systems, ${list(bSig)} add yield. ${list(noEffect.map((f, i) => i ? f.toLowerCase() : f))} show no clear yield effect in any contrast.`
     : 'Pooled effects of soil practices on crop yield and on the constraints they target.';
 
   // Screening flow
@@ -409,7 +420,7 @@ const load = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f
     ['Addressing a non-nutrient constraint', N0 - excluded, 'keep'],
     ['Not computable (zero or negative mean)', NOT_COMPUTABLE, 'out'],
     ['Analytic set', analytic, 'keep', studies]];
-  $('flow').innerHTML = flow.map(([l, n, c, s]) => `<div class="row ${c}"><span>${c === 'out' ? '− ' : ''}${esc(l)}</span><div class="track"><div class="bar" style="width:${Math.max(.6, 100 * n / N0)}%"></div></div><span class="n">${fmt(n)}${s ? `<br><small>${fmt(s)} studies</small>` : ''}</span></div>`).join('');
+  $('flow').innerHTML = flow.map(([l, n, c, s]) => `<div class="row ${c}"><span>${c === 'out' ? '− ' : ''}${esc(l)}</span><div class="track"><div class="bar" style="width:${Math.max(.6, 100 * n / N0)}%"></div></div><span class="n">${fmt(n)}${s ? `<br><small>${fmt(s)} stud${s === 1 ? 'y' : 'ies'}</small>` : ''}</span></div>`).join('');
 
   // Yield forest + detail
   let showPI = false;
@@ -445,9 +456,17 @@ const load = async f => { const r = await fetch(f); if (!r.ok) throw new Error(f
   $('tctx').innerHTML = `<p class="note" style="margin-top:10px">Moderator test: difference in yield effect, present versus absent.</p>` + table(D.stt, [['Constraint', d => d.constraint], ['Difference', d => pc(num(d.diff_pct_present_vs_absent)), 1], ['95% CI', d => num(d.diff_lb) == null ? '–' : `${pc(num(d.diff_lb))} to ${pc(num(d.diff_ub))}`], ['P', d => pval(num(d.p)), 1], ['Studies present / absent', d => `${d.studies_present} / ${d.studies_absent}`], ['Note', d => d.note === 'NA' ? '' : d.note]]);
 
   // Ladder
-  const LV = ['No direct evidence', 'Yield effects only', 'Indicator effects', 'Context tested'];
+  // Levels are not cumulative in script 04 (3 does not require 2), so only the level reached is marked.
+  const LV = ['Fewer than 5 studies', 'Yield effects', 'Indicator effect', 'Context tested'];
+  const has = v => v && v !== 'NA';
+  const what = r => {
+    const n = +r.studies_any_outcome, pr = has(r.direct_practices) ? r.direct_practices : '';
+    if (!pr) return 'No practice acting on this constraint in the Kenya ERA data.';
+    const head = n ? `${n} stud${n === 1 ? 'y' : 'ies'} test a practice on its own (A or B)` : 'Studied, but no practice tested on its own (A or B)';
+    return `${head}. Practices: ${pr}. Indicator: ${r.constraint_indicator_effects}`;
+  };
   $('ladder').innerHTML = `<div class="r"><span></span>${LV.map((l, i) => `<span class="hd">${i}: ${esc(l)}</span>`).join('')}<span class="hd">What is there</span></div>` +
-    [...D.lad].sort((a, b) => b.evidence_level - a.evidence_level).map(r => `<div class="r"><b>${esc(r.constraint)}</b>${[0, 1, 2, 3].map(i => `<div class="st${i <= +r.evidence_level && +r.evidence_level > 0 ? ' on' : ''}" title="${esc(LV[i])}"></div>`).join('')}<span>${esc(r.studies_any_outcome)} studies; ${esc(r.constraint_indicator_effects)}</span></div>`).join('');
+    [...D.lad].sort((a, b) => b.evidence_level - a.evidence_level || has(b.direct_practices) - has(a.direct_practices)).map(r => `<div class="r"><b>${esc(r.constraint)}</b>${[0, 1, 2, 3].map(i => `<div class="st${i === +r.evidence_level ? (has(r.direct_practices) ? ' on' : ' none') : ''}" title="${esc(i === +r.evidence_level && !has(r.direct_practices) ? 'No practice studied' : LV[i])}"></div>`).join('')}<span>${esc(what(r))}</span></div>`).join('');
 
   // Heatmaps
   const heat = (el, data, rk, ck, vk, colOrder, lab = c => c) => {

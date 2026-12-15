@@ -1,0 +1,22 @@
+"constraint","status","sites"
+"SOM depletion","absent (study-reported)",51
+"SOM depletion","present (study-reported)",21
+"SOM depletion","probable (spatial estimate)",54
+"SOM depletion","unknown",2
+"SOM depletion","unlikely (spatial estimate)",172
+"Soil acidity","absent (study-reported)",59
+"Soil acidity","present (study-reported)",53
+"Soil acidity","probable (spatial estimate)",59
+"Soil acidity","unknown",2
+"Soil acidity","unlikely (spatial estimate)",127
+"Soil compaction and structure","probable (spatial estimate)",107
+"Soil compaction and structure","unknown",2
+"Soil compaction and structure","unlikely (spatial estimate)",191
+"Soil erosion and runoff","probable (spatial estimate)",26
+"Soil erosion and runoff","unknown",2
+"Soil erosion and runoff","unlikely (spatial estimate)",272
+"Soil moisture deficit","absent (study-reported)",164
+"Soil moisture deficit","present (study-reported)",36
+"Soil moisture deficit","probable (spatial estimate)",7
+"Soil moisture deficit","unknown",2
+"Soil moisture deficit","unlikely (spatial estimate)",91

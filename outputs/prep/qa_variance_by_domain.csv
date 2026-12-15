@@ -1,0 +1,12 @@
+"outcome_domain","obs","pct_with_observed_sd","pct_single_rep","median_vi","pct_cv_from_outcome_crop","pct_sharing_control"
+"Crop productivity",5470,17,7,0.0693005974324729,86,83
+"Soil water",1436,21,26,0.00608779296773785,64,78
+"Soil organic matter",1005,12,6,0.00571691222576633,75,75
+"Economic returns",933,19,16,0.0586298693069997,61,84
+"Soil fertility (chemical)",672,7,5,0.0622000281365435,21,64
+"Erosion and runoff",476,8,20,0.178435464533799,8,23
+"Resource-use efficiency",428,29,9,0.0464722129227471,65,69
+"Costs and labour",417,13,15,0.0010088070962672,47,79
+"Soil biology and biodiversity",272,0,3,0.0464722129227471,0,67
+"Greenhouse gas emissions",158,49,5,0.03316524448501,71,73
+"Pests and pathogens",12,0,0,0.0622000281365435,0,50

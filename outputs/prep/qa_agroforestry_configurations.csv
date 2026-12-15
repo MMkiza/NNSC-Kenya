@@ -1,0 +1,100 @@
+"intervention_family","Out.SubInd","Product.Simple","obs","studies","trees","pct_with_fertiliser"
+"Agroforestry: alley cropping","Crop Yield","Maize",211,17,"Alnus Acuminata; Calliandra Calothyrsus.Leucaena Leucocephala; Cassia Siamea; Crotalaria ochrolueca",0
+"Agroforestry: alley cropping","Soil Moisture","Maize-Natural Fallow",108,1,"",0
+"Agroforestry: alley cropping","Crop Residue Yield","Maize",90,8,"Alnus Acuminata; Croton Megalocarpus; Gliricidia Sepium; Grevillea Robusta",7
+"Agroforestry: alley cropping","Crop Yield","Cowpea",22,3,"Cassia Siamea; Senna Siamea; senna spectabilis",0
+"Agroforestry: alley cropping","Crop Yield","Common Bean",21,3,"Croton Megalocarpus; Gliricidia Sepium; Grevillea Robusta; Melia Volkensii",0
+"Agroforestry: alley cropping","Land Equivalent Ratio","Maize",16,1,"Crotalaria ochrolueca",0
+"Agroforestry: alley cropping","Erosion","Maize",15,3,"Cassia Siamea; Grevillea Robusta.Cajanus Cajans; Senna Siamea",0
+"Agroforestry: alley cropping","Runoff","Maize",15,3,"Cassia Siamea; Grevillea Robusta.Cajanus Cajans; Senna Siamea",0
+"Agroforestry: alley cropping","Erosion","Cowpea",13,2,"Cassia Siamea; Senna Siamea",0
+"Agroforestry: alley cropping","Runoff","Cowpea",13,2,"Cassia Siamea; Senna Siamea",0
+"Agroforestry: alley cropping","Crop Residue Yield","Sorghum",9,3,"Acacia Saligna; Acacia Salinga",0
+"Agroforestry: alley cropping","Crop Residue Yield","Cowpea",8,2,"Acacia Salinga; senna spectabilis",0
+"Agroforestry: alley cropping","Erosion","Leucaena leucocephala-Maize",8,1,"",0
+"Agroforestry: alley cropping","Erosion","Leucaena leucocephala-Maize-Napier Grass",8,1,"",0
+"Agroforestry: alley cropping","Erosion","Maize-Napier Grass",8,1,"",0
+"Agroforestry: alley cropping","Erosion","Maize-Napier Grass-Natural Fallow",8,1,"",0
+"Agroforestry: alley cropping","Erosion","Maize-Natural Fallow",8,1,"",0
+"Agroforestry: alley cropping","Soil Moisture","Cowpea",8,1,"Acacia Saligna",0
+"Agroforestry: alley cropping","Soil Moisture","Sorghum",8,1,"Acacia Saligna",0
+"Agroforestry: alley cropping","Water Use","Sorghum",8,1,"Acacia Saligna",0
+"Agroforestry: alley cropping","Water Use Efficiency","Sorghum",8,2,"Acacia Saligna",0
+"Agroforestry: alley cropping","Crop Residue Yield","Common Bean",6,1,"Grevillea Robusta",0
+"Agroforestry: alley cropping","Crop Yield","Mung Bean",6,1,"",0
+"Agroforestry: alley cropping","Gross Margin","Maize",6,1,"Crotalaria ochrolueca; Desmodium intortum",0
+"Agroforestry: alley cropping","Gross Return","Maize",6,1,"Crotalaria ochrolueca; Desmodium intortum",0
+"Agroforestry: alley cropping","Labour Cost","Maize",6,1,"Crotalaria ochrolueca; Desmodium intortum",0
+"Agroforestry: alley cropping","Variable Cost","Maize",6,1,"Crotalaria ochrolueca; Desmodium intortum",0
+"Agroforestry: alley cropping","Crop Yield","Napier Grass",5,1,"Leucaena Ieucocephala",0
+"Agroforestry: alley cropping","Biomass Yield","Natural Fallow",4,1,"",0
+"Agroforestry: alley cropping","Crop Residue Yield","Cowpea-Sorghum",4,1,"Acacia Salinga",0
+"Agroforestry: alley cropping","Crop Yield","Sorghum",4,1,"",0
+"Agroforestry: alley cropping","Infiltration Rate","Coffee-Common Bean",4,1,"",0
+"Agroforestry: alley cropping","Soil Moisture","Coffee-Common Bean",4,1,"",0
+"Agroforestry: alley cropping","Water Use Efficiency","Cowpea",4,1,"Acacia Saligna",0
+"Agroforestry: alley cropping","Soil Moisture","Common Bean",2,1,"Croton Megalocarpus.Melia Volkensii.Senna Spectabilis.Gliricidia Sepium",0
+"Agroforestry: alley cropping","Soil Moisture","Maize",2,1,"Croton Megalocarpus.Melia Volkensii.Senna Spectabilis.Gliricidia Sepium",0
+"Agroforestry: alley cropping","Soil Available Nitrogen","Leucaena leucocephala-Maize",1,1,"",0
+"Agroforestry: alley cropping","Soil Available Nitrogen","Leucaena leucocephala-Maize-Napier Grass",1,1,"",0
+"Agroforestry: alley cropping","Soil Available Nitrogen","Maize-Napier Grass",1,1,"",0
+"Agroforestry: alley cropping","Soil Available Nitrogen","Maize-Napier Grass-Natural Fallow",1,1,"",0
+"Agroforestry: alley cropping","Soil Available Nitrogen","Maize-Natural Fallow",1,1,"",0
+"Agroforestry: alley cropping","Soil Nitrogen","Fodder Tree-Napier Grass",1,1,"Leucaena Ieucocephala",0
+"Agroforestry: alley cropping","Soil Nitrogen","Sorghum",1,1,"",0
+"Agroforestry: alley cropping","Soil Organic Carbon","Leucaena leucocephala-Maize",1,1,"",0
+"Agroforestry: alley cropping","Soil Organic Carbon","Leucaena leucocephala-Maize-Napier Grass",1,1,"",0
+"Agroforestry: alley cropping","Soil Organic Carbon","Maize-Napier Grass",1,1,"",0
+"Agroforestry: alley cropping","Soil Organic Carbon","Maize-Napier Grass-Natural Fallow",1,1,"",0
+"Agroforestry: alley cropping","Soil Organic Carbon","Maize-Natural Fallow",1,1,"",0
+"Agroforestry: alley cropping","Soil Organic Matter","Fodder Tree-Napier Grass",1,1,"Leucaena Ieucocephala",0
+"Agroforestry: biomass transfer","Crop Yield","Maize",495,17,"Cajanus Cajan; Calliandra Calothyrsus; Calliandra calothyrsus; Cassia Siamea",27
+"Agroforestry: biomass transfer","Crop Residue Yield","Maize",59,3,"Cajanus Cajan; Crotalaria grahamiana; Esbanania Sesbanan; Leucaena leucocephala",0
+"Agroforestry: biomass transfer","Crop Residue Yield","Sorghum",40,1,"",50
+"Agroforestry: biomass transfer","Soil Nitrogen","Maize",32,5,"Calliandra Calothyrsus; Calliandra calothyrsus; Crotalaria grahamiana; Senna Spectabilis",16
+"Agroforestry: biomass transfer","Soil Organic Carbon","Maize",32,5,"Calliandra Calothyrsus; Calliandra calothyrsus; Tithonia Diversifolia",12
+"Agroforestry: biomass transfer","Crop Yield","Sorghum",24,1,"",50
+"Agroforestry: biomass transfer","Soil Total Nitrogen","Maize",17,3,"",12
+"Agroforestry: biomass transfer","Gross Margin","Maize",16,2,"Leucaena leucocephala",12
+"Agroforestry: biomass transfer","Soil Nitrogen",NA,15,1,"Crotolaria grahamiana; Grevillea robusta; Sesbania sesban",0
+"Agroforestry: biomass transfer","Crop Yield","Cowpea",14,2,"Cassia Siamea; Senna Siamea",0
+"Agroforestry: biomass transfer","Biomass Yield","Maize",12,1,"",67
+"Agroforestry: biomass transfer","Soil Organic Carbon",NA,12,1,"Calliandra Calothyrsus; Tithonia Diversifolia",0
+"Agroforestry: biomass transfer","Soil Organic Carbon (Change)","Maize",12,2,"Calliandra Calothyrsus; Calliandra calothyrsus; Leucaena Leucocephala; Tithonia Diversifolia",67
+"Agroforestry: biomass transfer","Erosion","Cowpea",10,2,"Cassia Siamea; Senna Siamea",0
+"Agroforestry: biomass transfer","Erosion","Maize",10,2,"Cassia Siamea; Senna Siamea",0
+"Agroforestry: biomass transfer","Runoff","Cowpea",10,2,"Cassia Siamea; Senna Siamea",0
+"Agroforestry: biomass transfer","Runoff","Maize",10,2,"Cassia Siamea; Senna Siamea",0
+"Agroforestry: biomass transfer","Return to Labour","Maize",9,2,"Calliandra Calothyrsus; Leucaena Leucocephala; Tithonia Diversifolia",78
+"Agroforestry: biomass transfer","Benefit Cost Ratio (GRVC)","Sorghum",8,1,"",50
+"Agroforestry: biomass transfer","Gross Margin","Sorghum",8,1,"",50
+"Agroforestry: biomass transfer","Gross Return","Sorghum",8,1,"",50
+"Agroforestry: biomass transfer","Labour Cost","Sorghum",8,1,"",50
+"Agroforestry: biomass transfer","Soil Moisture","Maize",8,1,"",0
+"Agroforestry: biomass transfer","Soil NH4","Maize",8,1,"",0
+"Agroforestry: biomass transfer","Soil NO3","Maize",8,1,"",0
+"Agroforestry: biomass transfer","Variable Cost","Sorghum",8,1,"",50
+"Agroforestry: biomass transfer","Benefit Cost Ratio (GRVC)","Maize",6,1,"Calliandra Calothyrsus; Leucaena Leucocephala; Tithonia Diversifolia",100
+"Agroforestry: biomass transfer","Net Return","Maize",6,1,"Calliandra Calothyrsus; Leucaena Leucocephala; Tithonia Diversifolia",100
+"Agroforestry: biomass transfer","Biodiversity","Maize",4,1,"",0
+"Agroforestry: biomass transfer","Biodiversity","Maize-Tephrosia candida",4,1,"",0
+"Agroforestry: biomass transfer","Effective Cation Exchange Capacity","Maize",4,1,"",0
+"Agroforestry: biomass transfer","Nitrogen Use Efficiency (ARE Unspecificed)","Maize",4,1,"Senna Spectabilis; Tithonia Diversifolia",50
+"Agroforestry: biomass transfer","Phosphorus Use Efficiency (ARE Unspecified)","Maize",4,1,"Senna Spectabilis; Tithonia Diversifolia",50
+"Agroforestry: biomass transfer","Benefit Cost Ratio (GMVC)","Maize",3,1,"",33
+"Agroforestry: biomass transfer","Gross Return","Maize",3,1,"",33
+"Agroforestry: biomass transfer","Labour Cost","Maize",3,1,"",33
+"Agroforestry: biomass transfer","Variable Cost","Maize",3,1,"",33
+"Agroforestry: biomass transfer","Gross Margin","Maize-Natural Fallow",2,1,"",0
+"Agroforestry: biomass transfer","Labour Person Hours","Maize-Natural Fallow",2,1,"",0
+"Agroforestry: biomass transfer","Return to Labour","Maize-Natural Fallow",2,1,"",0
+"Agroforestry: biomass transfer","Soil Organic Carbon","Common Bean-Maize",2,1,"",0
+"Agroforestry: biomass transfer","Soil Organic Carbon","Maize-Natural Fallow",2,1,"",0
+"Agroforestry: biomass transfer","Variable Cost","Maize-Natural Fallow",2,1,"",0
+"Agroforestry: biomass transfer","Biomass Yield","Common Bean",1,1,"Leucaena leucocephala",0
+"Agroforestry: biomass transfer","Crop Yield","Common Bean",1,1,"Leucaena leucocephala",0
+"Agroforestry: biomass transfer","Gross Margin","Common Bean",1,1,"Leucaena leucocephala",0
+"Agroforestry: biomass transfer","Net Present Value","Common Bean-Maize",1,1,"",0
+"Improved fallows","Crop Yield","Maize",72,4,"Cajanus Cajan; Calopogonium Mucunoides; Centrosema Pubescens; Crotalaria Agatiflora",3
+"Improved fallows","Soil Nitrogen","Maize",48,2,"Crotalaria grahamiana; Senna Spectabilisabilis; Sesbanania Sesbanan",0
+"Improved fallows","Crop Residue Yield","Maize",30,1,"Cajanus Cajan; Crotalaria grahamiana; Esbanania Sesbanan; Senna Didymobotrya",0

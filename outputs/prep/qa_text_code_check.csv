@@ -1,0 +1,55 @@
+"Code","text_flag","C.Descrip","T.Descrip","SubPrName","SubPrName.Base","obs"
+"DM0014","codes: fertiliser in both arms; control text: no input","Conventional tillage + 0 R + 0 N","Conventional tillage + 3 R + 80 N","Inputs Urea-Mulch (nonNfix)-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",14
+"DM0014","codes: fertiliser in both arms; control text: no input","Conventional tillage + 0 R + 0 N","Zero tillage + 3R + 120 N","Inputs Urea-Mulch (nonNfix)-NoTill-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",14
+"DM0014","codes: fertiliser in both arms; control text: no input","Conventional tillage + 0 R + 0 N","Zero tillage + 3R + 80 N","Inputs Urea-Mulch (nonNfix)-NoTill-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",14
+"DM0014","codes: fertiliser in both arms; control text: no input","Conventional tillage + 0 R + 0 N","Zero tillage + 5R + 80 N","Inputs Urea-Mulch (nonNfix)-NoTill-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",14
+"LM0155","codes: fertiliser in both arms; control text: no input","continous maize+0N +residue added+basal K","intercropping legume-maize + 0N + residue added + basal K","Intercrop (Mixed)","Inputs K-Inputs P-Residue Unkn (NoID; NoFate)-Seed Improv",5
+"LM0155","codes: fertiliser in both arms; control text: no input","continous maize+0N +residue added+basal K","intercropping legume-maize + 60N + residue added + basal K","Inputs Urea-Intercrop (Mixed)","Inputs K-Inputs P-Residue Unkn (NoID; NoFate)-Seed Improv",5
+"LM0155","codes: fertiliser in both arms; control text: no input","continous maize+0N +residue added+basal K","rotation legume-maize + residue added + basal K","Inputs Urea-Rotation (Mixed)","Inputs K-Inputs P-Residue Unkn (NoID; NoFate)-Seed Improv",5
+"LM0155","codes: fertiliser in both arms; control text: no input","continous maize+0N +residue added+basal K","rotation legume-maize + residue added + basal K","Rotation (Mixed)","Inputs K-Inputs P-Residue Unkn (NoID; NoFate)-Seed Improv",5
+"LM0155","codes: fertiliser in both arms; control text: no input","intercropping legume-maize+0N+no residue added+basal K","intercropping legume-maize + 0N + residue added + basal K","Residue Unkn (NoID; NoFate)","Inputs K-Inputs P-Intercrop (Mixed)-Seed Improv",7
+"LM0155","codes: fertiliser in both arms; control text: no input","intercropping legume-maize+0N+no residue added+basal K","intercropping legume-maize + 60N + residue added + basal K","Inputs Urea-Residue Unkn (NoID; NoFate)","Inputs K-Inputs P-Intercrop (Mixed)-Seed Improv",7
+"LM0252","codes: fertiliser in both arms; control text: no input","no input","FYM","Inputs Manure","Inputs K-Seed Improv",2
+"LM0252","codes: fertiliser in both arms; control text: no input","no input","FYM + TSP","Inputs Manure-Inputs P","Inputs K-Seed Improv",4
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Calliandra calothyrsus","AgrFor Prune Incorp (Nfix)","Inputs P-Seed Improv",20
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Calliandra calothyrsus + 30 kg N","AgrFor Prune Incorp (Nfix)-Inputs Micro-Inputs N","Inputs P-Seed Improv",20
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Cattle manure","Inputs Manure","Inputs P-Seed Improv",20
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Cattle manure + 30 kg N","Inputs Manure-Inputs Micro-Inputs N","Inputs P-Seed Improv",20
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Mucuna pruriens","Residue Incorp (Nfix)","Inputs P-Seed Improv",20
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Mucuna pruriens + 30 kg N","Inputs Micro-Inputs N-Residue Incorp (Nfix)","Inputs P-Seed Improv",20
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Tithonia diversifolia","Residue Incorp (nonNfix)","Inputs P-Seed Improv",20
+"NN0348","codes: fertiliser in both arms; control text: no input","Control.no input","Tithonia diversifolia + 30 kg N","Inputs Micro-Inputs N-Residue Incorp (nonNfix)","Inputs P-Seed Improv",20
+"AC0057","control combines several treatments","Conv sole maize...Trad sole maize","Conv legume...Trad legume***Conv maize int...Trad maize int","Intercrop (Mixed)",NA,1
+"CJ0064","control combines several treatments","D15C...Doc","D15F...DOF","Inputs N-Residue Unkn (NoID; NoFate)","Inputs P-Seed Improv",17
+"CJ0064","control combines several treatments","D15C...Doc","D15RF...DORF","Inputs N-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",15
+"CJ0064","control combines several treatments","D15C...Doc","D15RFM...D0RFM","Inputs Manure-Inputs N-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",17
+"CJ0064","control combines several treatments","D15C...Doc","D15RML...DoRML>>D15RML...DoRML***lab_D15...Lab_D0","Inputs Manure-Intercrop (Mixed)-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",17
+"CJ0064","control combines several treatments","D15C...Doc","D15RTiM...DoRTiM","AgFor Prune (Unknown)-Inputs Manure-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",17
+"CJ0064","control combines several treatments","D15C...Doc","D15RTiP...DoRTiP","AgFor Prune (Unknown)-Residue Unkn (nonNfix; NoFate)","Inputs P-Seed Improv",17
+"JO0093","control combines several treatments","511-Control...612-Control...614-Control","511-Calliandra...612-Calliandra...614-Calliandra","AgrFor Prune Incorp (Nfix)","Inputs K-Seed Improv",2
+"JO0093","control combines several treatments","511-Control...612-Control...614-Control","511-Croton...612-Croton...614-Croton","AgrFor Prune (nonNfix)","Inputs K-Seed Improv",2
+"JO0093","control combines several treatments","511-Control...612-Control...614-Control","511-Lantana...612-Lantana...614-Lantana","AgrFor Prune (nonNfix)","Inputs K-Seed Improv",2
+"JO0093","control combines several treatments","511-Control...612-Control...614-Control","511-Senna...612-Senna...614-Senna","AgrFor Prune Incorp (Nfix)","Inputs K-Seed Improv",2
+"JO0093","control combines several treatments","511-Control...612-Control...614-Control","511-Sesbania...612-Sesbania...614-Sesbania","AgrFor Prune Incorp (Nfix)","Inputs K-Seed Improv",2
+"JO0093","control combines several treatments","511-Control...612-Control...614-Control","511-Tithonia...612-Tithonia...614-Tithonia","AgrFor Prune (nonNfix)","Inputs K-Seed Improv",2
+"LM0194","control combines several treatments","(Mz) CTMSr+CR.NY+0N+P...(Mz) CTMSr-CR.NY+0N+P<<CTMSr - N + P","(Mz) CAMSr+CR.NY+0N+P...(Mz) CAMSr-CR.NY+0N+P<<CAMSr -N + P","MinTill-Mulch (noID)","Inputs K-Inputs P-Rotation (Mixed)",1
+"LM0194","control combines several treatments","(Mz) CTMSr+CR.NY+0N+P...(Mz) CTMSr-CR.NY+0N+P<<CTMSr - N + P","(Mz) CAMSr+CR.NY+P...(Mz) CAMSr-CR.NY+P<<CAMSr + N + P","Inputs Urea-MinTill-Mulch (noID)","Inputs K-Inputs P-Rotation (Mixed)",1
+"LM0194","control combines several treatments","(Mz) CTMSr+CR.NY+0N...(Mz) CTMSr-CR.NY+0N<<CTMSr - N - P","(Mz) CAMSr+CR.NY+0N+P...(Mz) CAMSr-CR.NY+0N+P<<CAMSr -N + P","Inputs P-MinTill-Mulch (noID)","Inputs K-Rotation (Mixed)",1
+"LM0194","control combines several treatments","(Mz) CTMSr+CR.NY+0N...(Mz) CTMSr-CR.NY+0N<<CTMSr - N - P","(Mz) CAMSr+CR.NY+0N...(Mz) CAMSr-CR.NY+0N<<CAMSr - N - P","MinTill-Mulch (noID)","Inputs K-Rotation (Mixed)",1
+"LM0194","control combines several treatments","(Mz) CTMSr+CR.NY+0N...(Mz) CTMSr-CR.NY+0N<<CTMSr - N - P","(Mz) CAMSr+CR.NY+P...(Mz) CAMSr-CR.NY+P<<CAMSr + N + P","Inputs P-Inputs Urea-MinTill-Mulch (noID)","Inputs K-Rotation (Mixed)",1
+"LM0194","control combines several treatments","(Mz) CTMSr+CR.NY+P...(Mz) CTMSr-CR.NY+P<<CTMSr + N + P","(Mz) CAMSr+CR.NY+P...(Mz) CAMSr-CR.NY+P<<CAMSr + N + P","MinTill-Mulch (noID)","Inputs K-Inputs P-Inputs Urea-Rotation (Mixed)",1
+"NM0091","control combines several treatments","Riana F1_S4...Gloria F1_S4...Triperio F1_S4","Riana F1_S1...Gloria F1_S1...Triperio F1_S1","Irrigation Supp","Inputs Manure-Inputs P-Seed Improv",6
+"NM0091","control combines several treatments","Riana F1_S4...Gloria F1_S4...Triperio F1_S4","Riana F1_S2...Gloria F1_S2...Triperio F1_S2","Irrigation Supp","Inputs Manure-Inputs P-Seed Improv",6
+"NM0091","control combines several treatments","Riana F1_S4...Gloria F1_S4...Triperio F1_S4","Riana F1_S3...Gloria F1_S3...Triperio F1_S3","Irrigation Supp","Inputs Manure-Inputs P-Seed Improv",6
+"SP0006","control combines several treatments","CV-PK...CV-NK...CV-NP...CV-NPK...CV-Cont","CS-Cont...CV-Cont","Mulch (noID)",NA,2
+"SP0006","control combines several treatments","CV-PK...CV-NK...CV-NP...CV-NPK...CV-Cont","CS-NK...CV-NK","Inputs K-Inputs Urea-Mulch (noID)",NA,2
+"SP0006","control combines several treatments","CV-PK...CV-NK...CV-NP...CV-NPK...CV-Cont","CS-NP...CV-NP","Inputs P-Inputs Urea-Mulch (noID)",NA,2
+"SP0006","control combines several treatments","CV-PK...CV-NK...CV-NP...CV-NPK...CV-Cont","CS-NPK...CV-NPK","Inputs K-Inputs P-Inputs Urea-Mulch (noID)",NA,2
+"SP0006","control combines several treatments","CV-PK...CV-NK...CV-NP...CV-NPK...CV-Cont","CS-PK...CS-NK...CS-NP...CS-NPK...CS-Cont","MinTill-Mulch (nonNfix)-Residue Unkn (nonNfix; NoFate)",NA,2
+"SP0006","control combines several treatments","CV-PK...CV-NK...CV-NP...CV-NPK...CV-Cont","CS-PK...CV-PK","Inputs K-Inputs P-Mulch (noID)",NA,2
+"LM0234","treatment text mentions fertiliser not in the codes","residual 20P+30 urea","residual 20P + improved fallow with bean-crotalaria + 30 urea","Green Manure (Nfix; Time)-Residue Incorp (noID)",NA,1
+"LM0234","treatment text mentions fertiliser not in the codes","residual 20P+30 urea","residual 20P + improved fallow with bean-tephrosia + 30 urea","Green Manure (Nfix; Time)-Residue Incorp (noID)",NA,1
+"LM0234","treatment text mentions fertiliser not in the codes","residual 40P+30 urea","residual 40P + improved fallow with bean-crotalaria + 30 urea","Green Manure (Nfix; Time)-Residue Incorp (noID)",NA,1
+"LM0234","treatment text mentions fertiliser not in the codes","residual 40P+30 urea","residual 40P + improved fallow with bean-tephrosia + 30 urea","Green Manure (Nfix; Time)-Residue Incorp (noID)",NA,1
+"LM0234","treatment text mentions fertiliser not in the codes","residual 60P+30 urea","residual 60P + improved fallow with bean-crotalaria + 30 urea","Green Manure (Nfix; Time)-Residue Incorp (noID)",NA,1
+"LM0234","treatment text mentions fertiliser not in the codes","residual 60P+30 urea","residual 60P + improved fallow with bean-tephrosia + 30 urea","Green Manure (Nfix; Time)-Residue Incorp (noID)",NA,1

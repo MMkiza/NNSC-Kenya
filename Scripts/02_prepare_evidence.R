@@ -4,7 +4,7 @@
 # Stage 3-4: data validation, screening, contrast typing, classification,
 # outcome harmonisation, constraint attribution and effect sizes.
 #
-# Author : Mordecai Mkiza (ABC/CIAT); methodological review with Claude
+# Author : Mordecai Mkiza (ABC); methodological review with Claude AI
 #
 # This script replaces Sections 3 and 6 of the main script and the data
 # preparation part of the meta-analysis script, so that ONE dataset feeds every

@@ -13,9 +13,8 @@
 #
 # This script describes WHERE constraints are likely on cropland. It does not
 # produce new soil maps: it uses published global layers (SoilGrids 2.0, SRTM,
-# WorldClim, GLAD cropland). A detailed national mapping exercise is being done
-# by another team; this script only provides the context needed for the
-# synthesis and must not be presented as a substitute for that work.
+# WorldClim, GLAD cropland). This script only provides the context needed for the
+# synthesis.
 #
 # Changes from the earlier version (from the internal review)
 #   - Each indicator is documented with its source, resolution and limitations

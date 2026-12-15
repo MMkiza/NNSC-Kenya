@@ -1,0 +1,49 @@
+"constraint","AEZ16simple","studies"
+"Biological constraints (pests, weeds)","cool / humid",14
+"Biological constraints (pests, weeds)","cool / subhumid",15
+"Biological constraints (pests, weeds)","warm / humid",2
+"Biological constraints (pests, weeds)","warm / humid,cool / humid",1
+"Biological constraints (pests, weeds)","warm / semiarid",4
+"Biological constraints (pests, weeds)","warm / subhumid",0
+"Biological constraints (pests, weeds)","warm / subhumid,cool / subhumid",0
+"Biological constraints (pests, weeds)",NA,0
+"SOM depletion","cool / humid",37
+"SOM depletion","cool / subhumid",36
+"SOM depletion","warm / humid",1
+"SOM depletion","warm / humid,cool / humid",1
+"SOM depletion","warm / semiarid",2
+"SOM depletion","warm / subhumid",15
+"SOM depletion","warm / subhumid,cool / subhumid",1
+"SOM depletion",NA,1
+"Soil compaction and structure","cool / humid",8
+"Soil compaction and structure","cool / subhumid",7
+"Soil compaction and structure","warm / humid",0
+"Soil compaction and structure","warm / humid,cool / humid",0
+"Soil compaction and structure","warm / semiarid",0
+"Soil compaction and structure","warm / subhumid",6
+"Soil compaction and structure","warm / subhumid,cool / subhumid",1
+"Soil compaction and structure",NA,0
+"Soil erosion and runoff","cool / humid",12
+"Soil erosion and runoff","cool / subhumid",18
+"Soil erosion and runoff","warm / humid",0
+"Soil erosion and runoff","warm / humid,cool / humid",0
+"Soil erosion and runoff","warm / semiarid",4
+"Soil erosion and runoff","warm / subhumid",7
+"Soil erosion and runoff","warm / subhumid,cool / subhumid",1
+"Soil erosion and runoff",NA,1
+"Soil moisture deficit","cool / humid",8
+"Soil moisture deficit","cool / subhumid",14
+"Soil moisture deficit","warm / humid",0
+"Soil moisture deficit","warm / humid,cool / humid",0
+"Soil moisture deficit","warm / semiarid",2
+"Soil moisture deficit","warm / subhumid",7
+"Soil moisture deficit","warm / subhumid,cool / subhumid",1
+"Soil moisture deficit",NA,0
+"Water limitation (supply)","cool / humid",0
+"Water limitation (supply)","cool / subhumid",6
+"Water limitation (supply)","warm / humid",0
+"Water limitation (supply)","warm / humid,cool / humid",0
+"Water limitation (supply)","warm / semiarid",0
+"Water limitation (supply)","warm / subhumid",1
+"Water limitation (supply)","warm / subhumid,cool / subhumid",0
+"Water limitation (supply)",NA,0

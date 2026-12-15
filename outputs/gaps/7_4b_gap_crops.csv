@@ -1,0 +1,56 @@
+"Product.Simple","intervention_family","studies","total"
+"Maize","Agroforestry: alley cropping",7,128
+"Maize","Agroforestry: biomass transfer",11,128
+"Maize","Crop diversification",20,128
+"Maize","Crop residue management",18,128
+"Maize","Improved fallows",3,128
+"Maize","In-field water harvesting",2,128
+"Maize","Organic amendments",38,128
+"Maize","Physical soil and water conservation",2,128
+"Maize","Reduced and zero tillage",11,128
+"Maize","Soil cover and mulching",14,128
+"Maize","Supplementary water supply",2,128
+"Common Bean","Agroforestry: alley cropping",1,15
+"Common Bean","Crop diversification",2,15
+"Common Bean","Crop residue management",2,15
+"Common Bean","Organic amendments",6,15
+"Common Bean","Reduced and zero tillage",2,15
+"Common Bean","Soil cover and mulching",1,15
+"Common Bean","Supplementary water supply",1,15
+"Soybean","Crop diversification",1,10
+"Soybean","Crop residue management",3,10
+"Soybean","Physical soil and water conservation",1,10
+"Soybean","Reduced and zero tillage",4,10
+"Soybean","Soil cover and mulching",1,10
+"Sorghum","Agroforestry: alley cropping",1,8
+"Sorghum","Agroforestry: biomass transfer",1,8
+"Sorghum","Crop diversification",1,8
+"Sorghum","Organic amendments",3,8
+"Sorghum","Physical soil and water conservation",1,8
+"Sorghum","Reduced and zero tillage",1,8
+"Cowpea","Agroforestry: biomass transfer",2,6
+"Cowpea","Crop diversification",1,6
+"Cowpea","In-field water harvesting",1,6
+"Cowpea","Physical soil and water conservation",1,6
+"Cowpea","Supplementary water supply",1,6
+"Potato","Crop diversification",3,4
+"Potato","Organic amendments",1,4
+"Coffee","Soil cover and mulching",1,2
+"Coffee","Supplementary water supply",1,2
+"Kale","Crop diversification",1,2
+"Kale","Supplementary water supply",1,2
+"Napier Grass","Agroforestry: alley cropping",1,2
+"Napier Grass","Organic amendments",1,2
+"Pigeon Pea","Crop diversification",1,2
+"Pigeon Pea","Crop residue management",1,2
+"Tomato","Crop diversification",2,2
+"Wheat","In-field water harvesting",1,2
+"Wheat","Soil cover and mulching",1,2
+"Cabbage","Supplementary water supply",1,1
+"Finger Millet","Crop diversification",1,1
+"Fodder Tree","Organic amendments",1,1
+"Huckleberry","Organic amendments",1,1
+"Lablab","Supplementary water supply",1,1
+"Onion","Crop diversification",1,1
+"Pearl Millet","Crop diversification",1,1
+"Rice","Supplementary water supply",1,1

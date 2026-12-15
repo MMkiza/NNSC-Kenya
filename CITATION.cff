@@ -10,12 +10,12 @@ authors:
     affiliation: "Alliance of Bioversity International and CIAT"
     orcid: "https://orcid.org/0009-0008-2206-8176"  
   Co-authors(will be added soon when available)
-  - last name: 
-    first name: 
-    affiliation: 
-    orcid: 
+  - last name: Joshi
+    first name: Namita
+    affiliation: "Alliance of Bioversity International and CIAT"
+    orcid: "https://orcid.org/0000-0002-1623-6910"
  
-repository-code: "https://github.com/MMkiza/nnsc-evidence-kenya"
+repository-code: "https://github.com/MMkiza/NNSC-Kenya"
 license: MIT
 keywords:
   - soil constraints

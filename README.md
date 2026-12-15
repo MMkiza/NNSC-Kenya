@@ -1,4 +1,4 @@
-# Evidence dataset on solutions for non-nutrient soil constraints (The NNSC-Kenya)
+# NNSC-Kenya:Evidence dataset on solutions for non-nutrient soil constraints
 
 **The NNSC-Kenya** has two parts:
 

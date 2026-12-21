@@ -117,7 +117,7 @@ All spatial layers are accessed through the R package `geodata`. Users must foll
 
 ## How to cite
 
-To be added later
+Please cite the archived version using its DOI (see the badge above, or `CITATION.cff`)
 
 ## Contact
 
